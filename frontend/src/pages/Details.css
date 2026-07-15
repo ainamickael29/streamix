@@ -1,0 +1,132 @@
+.details-backdrop {
+  background-size: cover;
+  background-position: center top;
+  padding-top: var(--space-6);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.details-header {
+  display: flex;
+  gap: var(--space-4);
+  padding-bottom: var(--space-5);
+  align-items: flex-start;
+}
+
+.details-poster {
+  width: 220px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.details-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin: 0 0 var(--space-2);
+}
+
+.details-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-text-dim);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-3);
+}
+
+.details-genres {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3);
+}
+
+.genre-tag {
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  color: var(--color-text-dim);
+}
+
+.details-overview {
+  max-width: 640px;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.details-extra {
+  color: var(--color-text-dim);
+  font-size: 0.85rem;
+}
+
+.details-trailer {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.details-trailer iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.cast-row {
+  display: flex;
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+}
+
+.cast-card {
+  flex: 0 0 120px;
+}
+
+.cast-card img,
+.cast-card-fallback {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
+}
+
+.cast-card-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+}
+
+.cast-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+
+.cast-role {
+  font-size: 0.78rem;
+  color: var(--color-text-dim);
+  margin: 2px 0 0;
+}
+
+@media (max-width: 700px) {
+  .details-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .details-meta,
+  .details-genres {
+    justify-content: center;
+  }
+}

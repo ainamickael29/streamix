@@ -1,0 +1,23 @@
+.favorite-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-dim);
+  font-size: 1.1rem;
+  padding: 2px;
+  line-height: 1;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.favorite-btn:hover {
+  color: var(--color-red);
+  transform: scale(1.1);
+}
+
+.favorite-btn.active {
+  color: var(--color-red);
+}
+
+.favorite-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

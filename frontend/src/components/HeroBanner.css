@@ -1,0 +1,36 @@
+.hero-banner {
+  background-size: cover;
+  background-position: center top;
+  min-height: 62vh;
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.hero-banner-content {
+  padding-bottom: var(--space-6);
+  max-width: 640px;
+}
+
+.hero-banner-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  margin: var(--space-2) 0;
+  letter-spacing: 0.01em;
+}
+
+.hero-banner-overview {
+  color: var(--color-text-dim);
+  margin-bottom: var(--space-4);
+}
+
+.hero-banner-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.hero-banner-actions .btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

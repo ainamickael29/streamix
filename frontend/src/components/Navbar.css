@@ -1,0 +1,127 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(14, 12, 11, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  gap: var(--space-4);
+}
+
+.navbar-brand {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.navbar-brand span {
+  color: var(--color-red);
+}
+
+.navbar-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.navbar-links a {
+  font-size: 0.92rem;
+  color: var(--color-text-dim);
+  white-space: nowrap;
+}
+
+.navbar-links a:hover {
+  color: var(--color-text);
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  color: var(--color-text-dim);
+  flex: 1;
+  max-width: 320px;
+}
+
+.navbar-search input {
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  width: 100%;
+  font-size: 0.88rem;
+}
+
+.navbar-search input::placeholder {
+  color: var(--color-text-dim);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.navbar-user-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-line);
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--space-4);
+    display: none;
+    gap: var(--space-3);
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .navbar-search {
+    max-width: none;
+    order: -1;
+  }
+
+  .navbar-user {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
